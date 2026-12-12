@@ -1,0 +1,84 @@
+{
+  "nome": "MHS Empilhadeiras",
+  "slug": "projeto-mhs",
+  "negocio": "Manutenção mecânica e hidráulica de empilhadeiras (motor, transmissão, freios, hidráulica) e venda de empilhadeiras seminovas revisadas",
+  "publico": "Indústrias, armazéns e operações logísticas de Xanxerê (SC) e região",
+  "acao": "orcamento",
+  "identidade": {
+    "cores": {
+      "fundo": "#121110",
+      "texto": "#f1ede4",
+      "acento": "#f5b800"
+    },
+    "fontes": {
+      "titulo": "Antonio",
+      "texto": "Archivo",
+      "numeros": "IBM Plex Mono"
+    },
+    "clima": [
+      "robusto",
+      "direto",
+      "de oficina"
+    ],
+    "tema": "escuro"
+  },
+  "logo": "D:/DevClub/mhs-empilhadeiras/Logos/Logo sem fundo (600 x 350 px).png",
+  "material_real": {
+    "fotos_proprias": "D:/DevClub/Projetos/projeto-mhs/fonte/fotos-facebook (baixadas do Facebook da MHS) e D:/DevClub/mhs-empilhadeiras/Marcelo.jpg",
+    "cardapio": "Serviços: manutenção de motor; manutenção de transmissão; sistema de freios; sistemas hidráulicos (comandos, cilindros, bombas e mangueiras); venda de empilhadeiras seminovas revisadas",
+    "precos": {
+      "Empilhadeira STILL RC4425C, 2022, 2.500 kg (anúncio de 25/10/2025, confirmar se ainda está à venda)": "R$ 80.000"
+    },
+    "horarios": "",
+    "endereco": "Rua Aparício Júlio Farrapo, 662, Xanxerê, SC",
+    "telefone_fixo": "(49) 3433-1159",
+    "dono": "Marcelo (aceita aparecer no site)",
+    "numeros_reais": []
+  },
+  "copy": {
+    "frase_abertura": "",
+    "diferenciais": [
+      "atendimento técnico focado em agilidade para indústria e logística",
+      "equipamentos vendidos com documentação e manutenção em dia",
+      "atendimento direto e rápido pelo WhatsApp"
+    ],
+    "textos_prontos": "Escritos pelo Claude a pedido do usuário",
+    "depoimentos_reais": []
+  },
+  "referencias": [],
+  "whatsapp": {
+    "numero": "5549999987484",
+    "mensagem": "Olá, vim do site. Pode me ajudar?"
+  },
+  "email_contato": "schmitmhs@gmail.com",
+  "secoes": [
+    "frase: a oficina do Marcelo em Xanxerê",
+    "lista: serviços",
+    "dupla: quem atende (Marcelo)",
+    "passos: do pedido ao orçamento",
+    "perguntas",
+    "dupla: empilhadeira à venda com ficha técnica",
+    "visita: formulário de orçamento e contatos"
+  ],
+  "direcao": {
+    "negocio": "Oficina que conserta e vende empilhadeiras para indústrias e armazéns de Xanxerê e região",
+    "acao": "Pedir orçamento pelo WhatsApp ou pelo formulário",
+    "carater": "robusto, direto, de oficina",
+    "mundo": "Graxa, aço, cilindro hidráulico, piso de concreto, pátio de terra e portão de oficina no oeste catarinense; amarelo de segurança",
+    "momento": "O filme da abertura (do cilindro hidráulico à máquina inteira) e a ficha técnica da empilhadeira à venda com o preço",
+    "assinatura": "Dados técnicos em fonte mono, como a plaqueta de identificação que vem rebitada na máquina"
+  },
+  "conceito": "Do cilindro hidráulico à empilhadeira pronta para voltar ao trabalho",
+  "midia": {
+    "video": "pronto",
+    "video_arquivo": "",
+    "fotos": [
+      "proprias"
+    ],
+    "fotos_pasta": "D:/DevClub/Projetos/projeto-mhs/fonte/fotos-facebook"
+  },
+  "modelos": {
+    "video": "Google Flow (Veo), gerado pelo usuário",
+    "imagem": ""
+  }
+}
